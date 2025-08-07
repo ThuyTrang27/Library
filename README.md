@@ -1,0 +1,1 @@
+Hi, Toi ten Nguyen Thuy Trang, sinh vien lop PNV27A tai PNV
